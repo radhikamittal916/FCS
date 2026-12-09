@@ -1,0 +1,4 @@
+Practical 05
+
+Aim:
+Create and manage Linux processes using fork(), exec() and wait(); study parent-child relationships and process lifecycle.

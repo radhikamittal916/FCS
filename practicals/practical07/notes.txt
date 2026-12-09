@@ -1,0 +1,2 @@
+FCS lab notes
+Linux commands practised

@@ -1,0 +1,4 @@
+Practical 08
+
+Aim:
+Perform Linux command-line operations for file management, directory navigation, file viewing, searching, permissions and help.

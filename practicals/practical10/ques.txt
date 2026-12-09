@@ -1,0 +1,4 @@
+Practical 10
+
+Aim:
+Understand cloud computing, including IaaS, PaaS, SaaS and cloud deployment models, through hands-on activities.

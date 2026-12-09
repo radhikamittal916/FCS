@@ -1,0 +1,4 @@
+Practical 03
+
+Aim:
+Implement directory-oriented commands: cd, pwd, mkdir and rmdir with their options.

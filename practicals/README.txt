@@ -1,0 +1,1 @@
+FCS practicals: 13 folders, each with ques.txt and source.sh. Additional C/header/Makefile/text files are included where needed. Run scripts from Ubuntu/Linux using: bash source.sh (or ./source.sh). Some practicals require tools such as gcc, make, git, vmstat, htop, iostat, VirtualBox or a cloud account. Review commands before running them.

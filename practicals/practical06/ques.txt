@@ -1,0 +1,4 @@
+Practical 06
+
+Aim:
+Study Linux memory management using free, vmstat, malloc() and sbrk().

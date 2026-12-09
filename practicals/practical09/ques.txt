@@ -1,0 +1,4 @@
+Practical 09
+
+Aim:
+Create and manage a GitHub repository and synchronize local and remote repositories using remote, push, clone and pull.
