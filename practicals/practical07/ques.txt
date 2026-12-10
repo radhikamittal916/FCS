@@ -1,4 +1,0 @@
-Practical 07
-
-Aim:
-Understand version control and perform Git repository creation, staging, committing and history operations.

@@ -1,4 +1,0 @@
-Practical 13
-
-Aim:
-Analyze system performance by monitoring CPU, memory, disk activity and processes using top, htop, vmstat, iostat and free.

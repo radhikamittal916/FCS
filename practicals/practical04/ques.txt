@@ -1,4 +1,0 @@
-Practical 04
-
-Aim:
-Execute basic and user-status commands: su, sudo, man, help, history, who, whoami, id, uname, uptime, free, tty, cal, date, hostname, reboot and clear.

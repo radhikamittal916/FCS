@@ -1,4 +1,0 @@
-Practical 02
-
-Aim:
-Implement Linux file commands: cat, cp, mv, rm, ls, touch, which, whereis and whatis, with common options.

@@ -1,4 +1,0 @@
-Practical 01
-
-Aim:
-Installation and configuration of Linux; introduction to GCC compilation and execution; Linux timestamps; and automating a multi-file C build using Makefile.

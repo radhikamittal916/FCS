@@ -1,1 +1,0 @@
-GitHub practice: create a repository named fcs-lab on github.com, then use the commands in source.sh with your own repository URL. The script demonstrates the workflow with a local bare repository so it does not require credentials or internet access.

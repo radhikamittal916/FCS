@@ -1,4 +1,0 @@
-Practical 12
-
-Aim:
-Understand virtualization by creating and using a virtual machine in a virtualization environment.
